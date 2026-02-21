@@ -1,5 +1,11 @@
 # 📘 Google Step Up Challenge: How to Guide
 
+Welcome to the Step Up Google live online career challenge.
+"Power Google's Gemini Pro Breakthrough!
+Please relax and enjoy the event, we will send you all of the resources and instructions you need to complete the challenge at 7.00 pm tonight and you will be able to access them here.
+Please submit your work to info@digdata.online by Thursday 19th February and you will receive your certificate by Thursday 19th March.
+Please cotact us on info@digdata.online if you need any help.
+
 ## Your Mission: Power Google’s Gemini Pro Breakthrough
 
 Help Google launch a multi- market digital marketing campaign to reach and excite university
